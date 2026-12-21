@@ -320,8 +320,8 @@
 
 | Year | Title                                                        | Type                 | Venue | Paper                                    | code                                                         |
 | ---- | ------------------------------------------------------------ | -------------------- | ----- | ---------------------------------------- | ------------------------------------------------------------ |
+| 2027 | SparseEngine: Sparse-First Inference Engine | Architectural Design | ICLR | [Link](https://arxiv.org/abs/2609.39068) | [Link](https://github.com/CURRENTF/SparseEngine) ![](https://img.shields.io/github/stars/CURRENTF/SparseEngine.svg?style=social) |
 | 2026 | AVP: Agent Vector Protocol — Cross-Model Latent Transfer via KV-Cache Serialization and Vocabulary-Mediated Projection | Architectural Design | Open-source | [Spec](https://github.com/VectorArc/avp-spec) | [Link](https://github.com/VectorArc/avp-python) ![](https://img.shields.io/github/stars/VectorArc/avp-python.svg?style=social) |
-| 2026 | SparseEngine: Sparse-First Inference Engine | Architectural Design | arXiv | [Link](https://arxiv.org/abs/2609.39068) | [Link](https://github.com/CURRENTF/SparseEngine) ![](https://img.shields.io/github/stars/CURRENTF/SparseEngine.svg?style=social) |
 | 2025 | eLLM: Elastic Memory Management Framework for Efficient LLM Serving   | Architectural Design | arXiv | [Link](https://arxiv.org/pdf/2506.15155) | |
 | 2025 | Apt-Serve: Adaptive Request Scheduling on Hybrid Cache for Scalable LLM Inference Serving | Architectural Design | ACM | [Link](https://dl.acm.org/doi/10.1145/3725394) |  |
 | 2024 | vTensor: Flexible Virtual Tensor Management for Efficient LLM Serving | Architectural Design | arXiv | [Link](https://arxiv.org/pdf/2407.15309) | [Link](https://github.com/antgroup/glake) ![](https://img.shields.io/github/stars/antgroup/glake.svg?style=social) |
