@@ -270,6 +270,7 @@
 | 2024 | Lossless KV Cache Compression to 2% | Cross-Layer Sharing | arXiv | [Link](https://arxiv.org/pdf/2410.15252) |      |
 | 2024 | DHA: Learning Decoupled-Head Attention from Transformer Checkpoints via Adaptive Heads Fusion | Cross-Layer Sharing |  NeurIPS | [Link](https://arxiv.org/pdf/2406.06567) |      |
 | 2024 | Value Residual Learning For Alleviating Attention Concentration In Transformers | Cross-Layer Sharing | arXiv | [Link](https://arxiv.org/pdf/2410.17897) | [Link](https://github.com/Zcchill/Value-Residual-Learning) ![](https://img.shields.io/github/stars/Zcchill/Value-Residual-Learning?style=social) |
+| 2026 | Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents | Cross-Layer Sharing | arXiv | [Link](https://arxiv.org/pdf/2611.39694) | [Link](https://github.com/ddshif/TALA) ![](https://img.shields.io/github/stars/ddshif/TALA?style=social) |
 
 ## Architecture Alteration
 
